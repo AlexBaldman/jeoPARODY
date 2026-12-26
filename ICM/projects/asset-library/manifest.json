@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "asset:jeoparody:host:trebek-dope-01",
+      "type": "image",
+      "status": "registered",
+      "path": "assets/images/trebek/trebek-dope-01.png",
+      "gitBlobSha": "7f39be84eed9e13a05647ae7201e102802b0276e",
+      "source": "existing",
+      "provenance": {"note": "Existing Stage host image referenced in index.html; original creator not verified."},
+      "rights": {"status": "unverified"},
+      "tags": ["host", "portrait"],
+      "worlds": ["jeoparody"],
+      "sourceRefs": ["index.html"]
+    },
+    {
+      "id": "asset:stool-samples:mascot:amber-mosquito",
+      "type": "sprite",
+      "status": "concept",
+      "source": "concept",
+      "provenance": {"note": "Mascot description preserved; no image bytes located."},
+      "rights": {"status": "unverified"},
+      "tags": ["mascot", "pixel-art"],
+      "worlds": ["stool-samples"],
+      "sourceRefs": ["ICM/projects/stool-samples/README.md"]
+    }
+  ]
+}

@@ -54,6 +54,19 @@ Asset handling itself should become reusable infrastructure. Repeated manual pla
 
 Do not block jeoPARODY's playable-spine work on building a grand DAM/CMS. Establish stable conventions first; automate only after the pattern is proven.
 
+## Initial manifest proof
+
+`manifest.json` registers an existing Stage host image (exact Git blob identity) and records the amber mosquito as a concept, because its image bytes have not been located. Registration does not clear usage rights; both entries explicitly record unverified rights.
+
+From the repository root:
+
+```sh
+node scripts/check-asset-manifest.mjs
+node --test scripts/asset-manifest-regression.mjs
+```
+
+The version-1 proof validates stable unique IDs, safe repository-relative references, provenance notes, registered byte identity and separation of concepts from files. This has no runtime or deployment dependency.
+
 ## Next lead domino
 
-Implement the smallest machine-readable manifest + validation convention that can register one real Stage asset and the mosquito specimen without changing runtime behavior.
+Locate or produce the mosquito artwork with known provenance, then register a second real asset and demonstrate one consumer outside JeoPARODY.
